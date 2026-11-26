@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "name": "外星小猫（描摹矢量）",
+  "canvas": [
+    360,
+    320
+  ],
+  "scale": 2,
+  "renderer": "traced",
+  "anchors": {
+    "seat": [
+      180,
+      237
+    ],
+    "head": [
+      180,
+      140.2
+    ],
+    "headPivot": [
+      180,
+      188
+    ],
+    "eyeL": [
+      154.2,
+      149.8
+    ],
+    "eyeR": [
+      205.8,
+      150
+    ],
+    "earL": [
+      144.2,
+      118
+    ],
+    "earR": [
+      215.8,
+      118
+    ],
+    "shoulderL": [
+      159,
+      190
+    ],
+    "shoulderR": [
+      201,
+      190
+    ],
+    "pawL": [
+      151,
+      197
+    ],
+    "pawR": [
+      209,
+      197
+    ],
+    "tailRoot": [
+      216.5,
+      203.8
+    ]
+  },
+  "hitZones": {
+    "head": {
+      "type": "ellipse",
+      "c": [
+        180,
+        140
+      ],
+      "r": [
+        66,
+        46
+      ]
+    },
+    "body": {
+      "type": "ellipse",
+      "c": [
+        180,
+        196
+      ],
+      "r": [
+        58,
+        46
+      ]
+    },
+    "board": {
+      "type": "rect",
+      "x": 58,
+      "y": 232,
+      "w": 236,
+      "h": 64
+    }
+  },
+  "props": {
+    "mouse": {
+      "body": "#323030",
+      "border": "#141414",
+      "wheel": "#4FEF55"
+    },
+    "keyboard": {
+      "case": "#1B1A1A",
+      "deck": "#2A2828",
+      "key": "#EAF3EC",
+      "keyBorder": "#6B7A6E",
+      "accent": "#4FEF55",
+      "glow": "#4FEF55"
+    }
+  }
+}

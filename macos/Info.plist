@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh_CN</string>
+    <key>CFBundleDisplayName</key>
+    <string>KaKaCat</string>
+    <key>CFBundleExecutable</key>
+    <string>KaKaCat</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.kakacat.pet</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>KaKaCat</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>100</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>11.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSInputMonitoringUsageDescription</key>
+    <string>KaKaCat 需要「输入监控」权限，才能在打字或玩游戏时实时驱动小猫的爪子动作。所有按键与鼠标信号仅在本地内存中用于动画，绝不记录、保存或上传。</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>角色形象 © KaKaCat 作者；代码基于 KuroCat（MIT，© 2026 chanke17）修改</string>
+</dict>
+</plist>

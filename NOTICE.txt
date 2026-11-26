@@ -1,0 +1,31 @@
+KAKACAT · 第三方声明 / Third-Party Notices
+============================================================
+
+本项目（KAKACAT）是基于开源项目 KuroCat 的修改版本。
+
+基于 / Based on:
+    KuroCat
+    Copyright (c) 2026 chanke17
+    License: MIT
+
+依 MIT 协议要求，KuroCat 的完整版权声明与许可声明见随附文件：
+    LICENSE-KuroCat-MIT.txt
+
+我们保留了原项目的数据结构、物理系统与渲染框架，并在其之上做了以下修改：
+    · 全新的角色矢量皮肤（外星小猫，由本人绘制并矢量化）
+    · 头部/身体/手臂/尾巴的形变与跟随逻辑调整
+    · 表情系统（眨眼、开心、眯眼、受惊、生气）
+    · 特效系统（星星、小花、瞌睡符号、怒气符号、感叹号）
+    · 双击受惊跳跃动作
+    · 时间感知（夜间犯困）
+    · 专属化改造（移除皮肤切换、替换托盘图标、精简菜单）
+    · macOS 版移植/改写了 KuroCat 的输入监听（IOHIDManager + CGEventTap）
+      与 65% 键盘布局（Sources/InputEngine.swift、Sources/KeyMap.swift）
+    · macOS 版参考 KuroCat 的透明窗口命中穿透与 LaunchAgent 开机自启实现
+
+KAKACAT 的角色形象、美术素材与新增代码：
+    Copyright (c) 2026 KAKACAT 作者，保留所有权利。
+
+-----------------------------------------------------------
+MIT 协议不提供任何担保，软件按「现状」提供。
+The software is provided "AS IS", without warranty of any kind.

@@ -1,0 +1,41 @@
+name: Build KaKaCat for macOS
+
+on:
+  push:
+    branches: [ main, master ]
+    paths:
+      - 'macos/**'
+      - '.github/workflows/macos.yml'
+  workflow_dispatch:
+
+jobs:
+  build-macos:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show toolchain
+        run: |
+          sw_vers
+          xcodebuild -version || true
+          swiftc --version
+
+      - name: Build universal app
+        working-directory: macos
+        run: |
+          chmod +x build.sh
+          ./build.sh
+
+      - name: Inspect artifact
+        working-directory: macos
+        run: |
+          ls -lh build/
+          lipo -info "build/KaKaCat.app/Contents/MacOS/KaKaCat" || true
+
+      - name: Upload app zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: KaKaCat-macOS-universal
+          path: macos/build/KaKaCat-macOS-universal.zip
+          if-no-files-found: error

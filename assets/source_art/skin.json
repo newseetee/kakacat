@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "name": "外星小猫",
+  "canvas": [
+    360,
+    320
+  ],
+  "scale": 2,
+  "anchors": {
+    "seat": [
+      180.0,
+      237.0
+    ],
+    "head": [
+      180.0,
+      140.2
+    ],
+    "headPivot": [
+      180.0,
+      188.0
+    ],
+    "eyeL": [
+      154.2,
+      149.8
+    ],
+    "eyeR": [
+      205.8,
+      150.0
+    ],
+    "shoulderL": [
+      151.0,
+      179.0
+    ],
+    "shoulderR": [
+      209.0,
+      179.0
+    ],
+    "pawL": [
+      155.5,
+      247.5
+    ],
+    "pawR": [
+      204.5,
+      247.5
+    ],
+    "tailRoot": [
+      216.5,
+      203.8
+    ],
+    "earL": [
+      144.2,
+      118.0
+    ],
+    "earR": [
+      215.8,
+      118.0
+    ]
+  },
+  "layers": {
+    "body": "body_base.png",
+    "head": "head_base.png",
+    "eyes": {
+      "open": "eyes_open.png",
+      "closed": "eyes_closed.png",
+      "happy": "eyes_happy.png",
+      "special": "eyes_special.png"
+    },
+    "ear_left": {
+      "alert": "ear_left_alert.png",
+      "fold": "ear_left_fold.png"
+    },
+    "ear_right": {
+      "alert": "ear_right_alert.png",
+      "fold": "ear_right_fold.png"
+    },
+    "arm_left": {
+      "idle": "arm_left_idle.png",
+      "press": "arm_left_press.png"
+    },
+    "arm_right": {
+      "idle": "arm_right_idle.png",
+      "press": "arm_right_press.png"
+    },
+    "tail": [
+      "tail_01.png",
+      "tail_02.png",
+      "tail_03.png"
+    ]
+  },
+  "hitZones": {
+    "head": {
+      "type": "ellipse",
+      "c": [
+        180.0,
+        140.2
+      ],
+      "r": [
+        74.5,
+        46.8
+      ]
+    },
+    "body": {
+      "type": "ellipse",
+      "c": [
+        180.0,
+        192.2
+      ],
+      "r": [
+        56.5,
+        46.8
+      ]
+    },
+    "board": {
+      "type": "rect",
+      "x": 58,
+      "y": 232,
+      "w": 236,
+      "h": 64
+    }
+  },
+  "props": {
+    "mouse": {
+      "body": "#323030",
+      "border": "#181717",
+      "wheel": "#4FEF55"
+    },
+    "keyboard": {
+      "case": "#181717",
+      "deck": "#232121",
+      "key": "#EAF3EC",
+      "keyBorder": "#534F4F",
+      "accent": "#4FEF55",
+      "glow": "#4FEF55"
+    }
+  },
+  "armMode": "swap"
+}
