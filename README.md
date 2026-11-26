@@ -4,8 +4,6 @@
 
 原生实现，双平台：**Windows**（C++17 / Win32 / GDI+）与 **macOS**（Swift / AppKit）。
 
-![待机](screenshots/macos-idle.png)
-
 ## ⬇️ 下载
 
 <p align="center">
@@ -26,6 +24,8 @@
 > 按钮始终指向**最新版本**。历史版本、更新说明与 SHA256 校验和见 [Releases](https://github.com/newseetee/kakacat/releases)。
 >
 > macOS 包为 ad-hoc 签名，首次打开需放行：`xattr -dr com.apple.quarantine /Applications/KaKaCat.app`
+
+![待机](screenshots/macos-idle.png)
 
 ## 功能
 
