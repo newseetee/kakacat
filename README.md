@@ -118,7 +118,25 @@ windows/skins/alien_traced/
 
 重做角色的流程见 [源码说明](docs/源码说明.md)。
 
-## 开源声明
+## 许可
+
+**代码采用 MIT 许可证** —— 见 [`LICENSE`](LICENSE)。可自由使用、修改、分发与商用，需保留版权声明。
+
+**美术素材版权保留** —— 角色形象、矢量皮肤、图标、效果图**不在 MIT 范围内**。
+
+### 不在 MIT 范围内的内容
+
+| 路径 | 内容 |
+| --- | --- |
+| `assets/source_art/` | 原始角色图层（18 张 PNG） |
+| `windows/skins/alien_traced/` | 皮肤矢量数据与配色 |
+| `macos/Resources/` | 应用图标与菜单栏图标 |
+| `screenshots/` | 效果图 |
+
+以上内容版权归 KaKaCat 作者所有，未经书面许可不得用于其他项目、商品或商业用途。
+角色名称「KaKaCat」同样保留。
+
+### 上游许可
 
 本项目基于 [KuroCat](https://github.com/chanke17)（作者 chanke17，MIT 协议）修改而来，
 键盘布局与输入监听引擎移植自 KuroCat 1.3.5。
@@ -127,5 +145,3 @@ windows/skins/alien_traced/
 
 - [`LICENSE-KuroCat-MIT.txt`](LICENSE-KuroCat-MIT.txt) — 上游版权声明与许可全文
 - [`NOTICE.txt`](NOTICE.txt) — 本项目基于 KuroCat 的修改说明
-
-角色形象与美术素材版权归 KaKaCat 作者所有。

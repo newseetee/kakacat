@@ -23,8 +23,13 @@ KAKACAT · 第三方声明 / Third-Party Notices
       与 65% 键盘布局（Sources/InputEngine.swift、Sources/KeyMap.swift）
     · macOS 版参考 KuroCat 的透明窗口命中穿透与 LaunchAgent 开机自启实现
 
-KAKACAT 的角色形象、美术素材与新增代码：
-    Copyright (c) 2026 KAKACAT 作者，保留所有权利。
+KAKACAT 的角色形象与美术素材（assets/、windows/skins/、macos/Resources/、screenshots/）：
+    Copyright (c) 2026 KaKaCat Authors，保留所有权利。
+    这部分不在 MIT 许可范围内，未经书面许可不得用于其他项目、商品或商业用途。
+
+KAKACAT 的源代码（macos/Sources/、windows/src/ 及新增工具脚本）：
+    采用 MIT 许可证，全文见随附文件 LICENSE。
+    Licensed under the MIT License, see LICENSE for the full text.
 
 -----------------------------------------------------------
 MIT 协议不提供任何担保，软件按「现状」提供。

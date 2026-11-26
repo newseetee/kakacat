@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 KaKaCat Authors (https://github.com/newseetee/kakacat)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+NOTE ON ARTWORK / 美术素材说明
+
+The MIT License above applies to the SOURCE CODE of this repository.
+
+It does NOT grant any rights to the character design, illustrations, vector
+skin data, application icons, or screenshots contained in assets/,
+windows/skins/, macos/Resources/, and screenshots/. Those works are
+Copyright (c) 2026 KaKaCat Authors, All Rights Reserved, and may not be reused
+for other projects, products, or commercial purposes without written permission.
+
+上述 MIT 许可仅适用于本仓库的源代码，不包含角色形象、美术图层、皮肤矢量数据、
+应用图标与效果图。这些内容的版权归 KaKaCat 作者所有，保留所有权利；未经书面许可，
+不得用于其他项目、商品或商业用途。
