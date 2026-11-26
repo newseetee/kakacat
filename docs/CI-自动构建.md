@@ -21,7 +21,7 @@
 4. `lipo -info` 检查产物架构
 5. 上传 `macos/build/KaKaCat-macOS-universal.zip` 作为 artifact
 
-构建机为 `macos-14`（Apple Silicon），`build.sh` 内部用 `-target` 交叉编译 x86_64，
+构建机为 `macos-15`（Apple Silicon），`build.sh` 内部用 `-target` 交叉编译 x86_64，
 因此不需要 Intel 机器也能产出 universal 包。
 
 ## 下载产物

@@ -5,6 +5,7 @@ on:
     branches: [ main, master ]
     paths:
       - 'macos/**'
+      - 'windows/skins/**'
       - '.github/workflows/macos.yml'
   workflow_dispatch:
 
@@ -15,7 +16,7 @@ concurrency:
 
 jobs:
   build-macos:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - name: Checkout
         uses: actions/checkout@v4
