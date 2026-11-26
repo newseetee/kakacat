@@ -6,6 +6,27 @@
 
 ![待机](screenshots/macos-idle.png)
 
+## ⬇️ 下载
+
+<p align="center">
+  <a href="https://github.com/newseetee/kakacat/releases/latest/download/KaKaCat-macOS-universal.zip">
+    <img src="https://img.shields.io/badge/Download_for_macOS-Universal-000000?style=for-the-badge&logo=apple&logoColor=white" height="44" alt="Download for macOS">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/newseetee/kakacat/releases/latest/download/KaKaCat-Windows-v1.0.zip">
+    <img src="https://img.shields.io/badge/Download_for_Windows-No_install-0078D4?style=for-the-badge&logo=windows&logoColor=white" height="44" alt="Download for Windows">
+  </a>
+</p>
+
+| 平台 | 文件 | 大小 | 说明 |
+| --- | --- | --- | --- |
+| **macOS 11+** | [KaKaCat-macOS-universal.zip](https://github.com/newseetee/kakacat/releases/latest/download/KaKaCat-macOS-universal.zip) | 709 KB | universal，Apple Silicon + Intel 通用 |
+| **Windows 7+** | [KaKaCat-Windows-v1.0.zip](https://github.com/newseetee/kakacat/releases/latest/download/KaKaCat-Windows-v1.0.zip) | 537 KB | 免安装，解压即用 |
+
+> 按钮始终指向**最新版本**。历史版本、更新说明与 SHA256 校验和见 [Releases](https://github.com/newseetee/kakacat/releases)。
+>
+> macOS 包为 ad-hoc 签名，首次打开需放行：`xattr -dr com.apple.quarantine /Applications/KaKaCat.app`
+
 ## 功能
 
 - 呼吸、眨眼、**全局光标转头**、摸头三级反馈（眯眼 → 大眼笑）
