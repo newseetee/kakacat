@@ -35,3 +35,8 @@ xcuserdata/
 # ---------- 其他系统 ----------
 Thumbs.db
 desktop.ini
+
+# ---------- Linux ----------
+linux/.deps/
+linux/kakacat
+linux/release/

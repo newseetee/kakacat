@@ -1,0 +1,12 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=KaKaCat
+Name[zh_CN]=KaKaCat 外星猫桌宠
+Comment=Global keyboard & mouse desktop cat
+Comment[zh_CN]=全局键盘/鼠标联动的外星猫桌宠
+Exec=kakacat
+Icon=kakacat
+Terminal=false
+Categories=Utility;Amusement;
+StartupNotify=false
